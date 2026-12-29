@@ -8,6 +8,18 @@ An interactive map of the history of technology, from the control of fire to AI 
 `index.html` on valmis rakendus ühes failis. Teekide, ikoonide ja kirjatüüpide litsentsid on faili lõpus.
 `index.html` is the finished app in one file. Library, icon and font licences are at the end of the file.
 
+## Versioonid · Versions
+
+**v2.8 · 30.12.2026**
+- 39 uut sõlme, kokku 737: kuvarid kineskoobist OLED-ini, sisendseadmed ja ligipääsetavus, teadmiste kättesaadavus ning trükipressi eellugu ja järellugu.
+- Sõlme aknas on kaks uut osa: „Variandid ja teised lahendused“ ning „Ideest laia kasutuseni“.
+- 39 new nodes, 737 in total: displays from the picture tube to OLED, input devices and accessibility, access to knowledge, and what came before and after the printing press.
+- Two new sections in the node window: “Variants and alternatives” and “From idea to wide use”.
+
+**v2.6 · 29.12.2026**
+- Esimene avalik versioon, 698 sõlme.
+- First public version, 698 nodes.
+
 ## Õigused ja privaatsus
 
 © 2026 doktorscott. Vaata, jaga linki ja tsiteeri viitega. Palun ära kopeeri rakendust ega selle tekste mujale ega kasuta neid AI treenimiseks ilma loata. Teiste autorite teegid, ikoonid ja kirjatüübid on oma litsentsidega, kaubamärgid kuuluvad omanikele.
